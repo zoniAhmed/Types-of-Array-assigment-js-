@@ -1,0 +1,68 @@
+// Task 1: Grocery List Manager //
+let grocery =["bread", "milk", "eggs"];
+alert("grocery item bread, milk,eggs");
+
+grocery.unshift("sugar");
+console.log("After adding at begining:", "grocery");
+alert("After adding at beginning: " +  grocery.join(", "));
+
+grocery.push("cheese");
+console.log("After adding at end:", "grocery");
+alert("After adding at end: "  +  grocery.join(", "));
+
+grocery.shift();
+console.log("After removing from start:", "grocery");
+alert("After removing from start: "  +  grocery.join(", "));
+
+grocery.pop();
+console.log("After removing at end:", "grocery");
+alert("After removing at end: "  +  grocery.join(", "));
+
+console.log("Final grocery list:", "grocery");
+alert("Final grocery list: "  +  grocery.join(", "));
+
+// Task 2: Students List Update //
+let Students = ["Zoya", "Areeba", "Fatima", "Aroosa","Ferdous"];
+console.log("Original students list:" , "Students");
+alert("Original students list: " +  Students.join(", "));
+
+Students.splice(2, 1, "Hadiya");
+console.log("After replacing 3rd student:", "Students");
+alert("After replacing 3rd student: " +  Students.join(", "));
+
+Students.splice(1, 0, "Meerab");
+console.log("After adding at 2nd position: ", "Students");
+alert("After adding at 2nd position: " +  Students.join(", "));
+
+let NewStudents= Students.slice(0,3);
+console.log("Short list of first 3 students:", "NewStudents");
+alert("Short list of first 3 students: " + NewStudents.join(", "));
+
+console.log(" Final Updated students list:", "Students");
+alert("Final Updated student list: " + Students.join(", "));
+
+// Task 3: Favourite Movies Collection //
+let movies = ["Chalk N Duster", "Inception", "Donkey raja", "Hichki", "The Matrix"];
+console.log("Initial movie list:" , "movies");
+alert("Initial movie list: " + movies.join(", "));
+
+movies.push("Tenet", "Fight Club");
+console.log("After adding 2 more movies:", "movies");
+alert("After adding 2 more movies: " + movies.join(", "));
+
+movies.splice(3, 1); //Remove "hichki"
+console.log("After removing one from the middle: ", "movies");
+alert("After removing one from the middle: " + movies.join(", "));
+
+let shortmovies = movies.slice(0, 4);
+console.log("Short movie list (4 movies): ", "shortmovies");
+alert("Short movie list (4 movies): " + shortmovies.join(", "));
+
+movies.unshift("The Mysterious Note");
+console.log("After adding at the start: ", "movies");
+alert("After adding at the start: " + movies.join(", "));
+
+console.log("Final full movie list:" , "movies");
+console.log("Final short movie list:", "shortmovies");
+alert("Final full movie list: "+  movies.join(", "));
+alert("Final short movie list: " + shortmovies.join(", "));
